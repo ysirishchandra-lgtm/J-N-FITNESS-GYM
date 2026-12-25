@@ -1,0 +1,84 @@
+.jn-cta {
+  position: relative;
+  min-height: clamp(460px, 68vh, 720px);
+  display: flex;
+  align-items: center;
+  padding-block: clamp(72px, 10vw, 140px);
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.jn-cta__backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+.jn-cta__backdrop img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.jn-cta__vignette {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(circle at 50% 45%, rgba(11, 11, 11, 0.45) 0%, rgba(11, 11, 11, 0.92) 78%),
+    linear-gradient(
+      180deg,
+      #0b0b0b 0%,
+      rgba(11, 11, 11, 0.25) 28%,
+      rgba(11, 11, 11, 0.45) 75%,
+      #0b0b0b 100%
+    );
+}
+
+.jn-cta__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 22px;
+}
+
+.jn-cta__headline {
+  display: flex;
+  flex-direction: column;
+  font-family: var(--font-display);
+  font-size: clamp(2.85rem, 8.2vw, 9rem);
+  line-height: 0.9;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+}
+
+.jn-cta__headline-red {
+  color: var(--red-power);
+}
+
+.jn-cta__sub {
+  max-width: 52ch;
+  font-size: clamp(0.98rem, 1.2vw, 1.15rem);
+  color: var(--text-secondary);
+}
+
+.jn-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 8px;
+}
+
+@media (max-width: 767px) {
+  .jn-cta__actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .jn-cta__actions .jn-btn {
+    width: 100%;
+  }
+}

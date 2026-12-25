@@ -1,0 +1,126 @@
+.jn-navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: var(--navbar-height);
+  z-index: var(--z-navbar);
+  display: flex;
+  align-items: center;
+  background-color: transparent;
+  border-bottom: 1px solid transparent;
+  transition:
+    background-color 0.32s var(--ease-expo),
+    border-color 0.32s var(--ease-expo),
+    backdrop-filter 0.32s var(--ease-expo);
+}
+
+.jn-navbar--scrolled {
+  background-color: rgba(11, 11, 11, 0.9);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom-color: var(--border-subtle);
+}
+
+.jn-navbar__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.jn-navbar__brand {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.jn-navbar__nav {
+  display: none;
+}
+
+.jn-navbar__list {
+  display: flex;
+  align-items: center;
+  gap: clamp(20px, 2.5vw, 38px);
+  list-style: none;
+}
+
+.jn-navbar__link {
+  position: relative;
+  display: inline-block;
+  padding-block: 6px;
+  font-family: var(--font-body);
+  font-size: var(--text-nav);
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  color: var(--text-secondary);
+  transition: color 0.24s var(--ease-expo);
+}
+
+.jn-navbar__link::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  background-color: var(--red-power);
+  transform: scaleX(0);
+  transform-origin: right center;
+  transition: transform 0.28s var(--ease-expo);
+}
+
+.jn-navbar__link:hover,
+.jn-navbar__link--active {
+  color: var(--text-primary);
+}
+
+.jn-navbar__link:hover::after,
+.jn-navbar__link--active::after {
+  transform: scaleX(1);
+  transform-origin: left center;
+}
+
+.jn-navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.jn-navbar__cta {
+  display: none;
+}
+
+.jn-navbar__hamburger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+  background-color: rgba(17, 17, 17, 0.72);
+  transition:
+    border-color 0.25s ease,
+    color 0.25s ease;
+}
+
+.jn-navbar__hamburger:hover {
+  border-color: var(--red-power);
+  color: var(--red-interactive);
+}
+
+@media (min-width: 960px) {
+  .jn-navbar__nav {
+    display: block;
+  }
+
+  .jn-navbar__cta {
+    display: inline-flex;
+  }
+
+  .jn-navbar__hamburger {
+    display: none;
+  }
+}

@@ -1,0 +1,108 @@
+.jn-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: var(--text-button);
+  line-height: 1;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border: 1px solid transparent;
+  transition:
+    background-color 0.26s var(--ease-expo),
+    color 0.26s var(--ease-expo),
+    border-color 0.26s var(--ease-expo),
+    transform 0.22s var(--ease-expo);
+  will-change: transform;
+  cursor: pointer;
+}
+
+.jn-btn--sm {
+  padding: 10px 20px;
+  font-size: 0.875rem;
+  min-height: 44px;
+}
+
+.jn-btn--md {
+  padding: 14px 26px;
+  min-height: 52px;
+}
+
+.jn-btn--lg {
+  padding: 16px 32px;
+  min-height: 56px;
+}
+
+@media (max-width: 767px) {
+  .jn-btn--md,
+  .jn-btn--lg {
+    min-height: 50px;
+    padding: 14px 22px;
+  }
+}
+
+/* Primary: White Surface, Pitch-Black Text */
+.jn-btn--primary {
+  background-color: var(--text-primary);
+  color: var(--text-inverse);
+  border-color: var(--text-primary);
+}
+
+.jn-btn--primary:hover {
+  background-color: var(--red-power);
+  border-color: var(--red-power);
+  color: #ffffff;
+}
+
+/* Secondary: Clean Understated Outline / Editorial Secondary */
+.jn-btn--secondary {
+  background-color: transparent;
+  color: var(--text-primary);
+  border-color: rgba(245, 245, 245, 0.34);
+}
+
+.jn-btn--secondary:hover {
+  border-color: var(--red-power);
+  background-color: rgba(217, 56, 56, 0.12);
+  color: var(--text-primary);
+}
+
+/* Accent: Accessible Power-Red Button (#C82828 -> #D93838 hover with crisp white text) */
+.jn-btn--accent {
+  background-color: #c82828;
+  color: #ffffff;
+  border-color: #c82828;
+}
+
+.jn-btn--accent:hover {
+  background-color: var(--red-power);
+  border-color: var(--red-interactive);
+}
+
+.jn-btn:active {
+  transform: scale(0.98) !important;
+}
+
+.jn-btn__label {
+  display: inline-block;
+  transition: transform 0.26s var(--ease-expo);
+}
+
+.jn-btn:hover .jn-btn__label {
+  transform: translateX(-1px);
+}
+
+.jn-btn__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.26s var(--ease-expo);
+}
+
+.jn-btn:hover .jn-btn__icon {
+  transform: translate(2px, -2px);
+}

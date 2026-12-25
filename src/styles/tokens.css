@@ -1,0 +1,82 @@
+:root {
+  /* Core Palette — FITNEX Inspired Black, White & Power Red (Zero Gold / Zero Purple) */
+  --bg-primary: #0b0b0b;
+  --bg-secondary: #111111;
+  --surface-carbon: #1c1c1c;
+  --surface-elevated: #151515;
+
+  --red-power: #d93838;
+  --red-interactive: #ef4444;
+  --red-deep: #a91e24;
+  --red-glow: rgba(217, 56, 56, 0.24);
+  --red-ambient: rgba(217, 56, 56, 0.12);
+
+  --text-primary: #f5f5f5;
+  --text-secondary: #b8b8b8;
+  --text-muted: #929292;
+  --text-inverse: #0b0b0b;
+
+  --border-subtle: rgba(255, 255, 255, 0.12);
+  --border-strong: rgba(255, 255, 255, 0.28);
+  --border-red: rgba(217, 56, 56, 0.52);
+
+  /* Typography Families (3 self-hosted WOFF2 families, zero synthetic weight stretching) */
+  --font-display: 'Anton', 'Arial Narrow', sans-serif;
+  --font-heading: 'Barlow Condensed', sans-serif;
+  --font-condensed: 'Barlow Condensed', 'Anton', sans-serif;
+  --font-body: 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Centralized Fluid Typography Scale */
+  --text-display: clamp(3.35rem, 10vw, 11.25rem);
+  --text-hero-support: clamp(1.45rem, 3.1vw, 3.4rem);
+  --text-section: clamp(2.65rem, 6.8vw, 7.25rem);
+  --text-subheading: clamp(1.75rem, 3.5vw, 4rem);
+  --text-program: clamp(1.75rem, 3.7vw, 4.35rem);
+  --text-stat: clamp(2.5rem, 5.8vw, 6.25rem);
+  --text-interlude: clamp(2.85rem, 9.8vw, 10.5rem);
+  --text-footer-wordmark: clamp(3.15rem, 11.4vw, 13.5rem);
+
+  --text-body-large: clamp(1.0625rem, 1.32vw, 1.25rem);
+  --text-body: clamp(1rem, 1.18vw, 1.1875rem);
+  --text-button: clamp(0.875rem, 0.98vw, 0.98rem);
+  --text-nav: clamp(0.875rem, 0.96vw, 0.96875rem);
+  --text-label: clamp(0.75rem, 0.85vw, 0.875rem);
+
+  /* Spacing & Layout Scale */
+  --container-max: 1440px;
+  --gutter-desktop: clamp(20px, 4.2vw, 68px);
+  --section-py: clamp(68px, 8.8vw, 144px);
+  --navbar-height: 76px;
+
+  /* Motion */
+  --ease-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-power: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* Layers */
+  --z-base: 1;
+  --z-elevated: 10;
+  --z-navbar: 50;
+  --z-mobile-bar: 60;
+  --z-modal: 90;
+  --z-loader: 100;
+}
+
+@media (max-width: 1024px) {
+  :root {
+    --text-display: clamp(4.6rem, 9.5vw, 6.85rem);
+    --text-section: clamp(2.85rem, 7.5vw, 5.5rem);
+    --text-program: clamp(1.85rem, 4.6vw, 3.25rem);
+  }
+}
+
+@media (max-width: 767px) {
+  :root {
+    --text-display: clamp(3.25rem, 13.6vw, 5.15rem);
+    --text-hero-support: clamp(1.375rem, 5.6vw, 2rem);
+    --text-section: clamp(2.5rem, 10.8vw, 4rem);
+    --text-program: clamp(1.75rem, 7vw, 2.55rem);
+    --text-stat: clamp(2.4rem, 10.5vw, 3.5rem);
+    --text-interlude: clamp(2.75rem, 12.2vw, 4.75rem);
+    --navbar-height: 64px;
+  }
+}

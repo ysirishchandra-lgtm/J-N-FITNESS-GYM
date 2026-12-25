@@ -1,0 +1,44 @@
+.jn-mobile-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-mobile-bar);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background-color: rgba(11, 11, 11, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-top: 1px solid var(--border-subtle);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+
+.jn-mobile-bar__item {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  min-height: 54px;
+  font-family: var(--font-body);
+  font-weight: 700;
+  font-size: 0.8125rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-primary);
+  border-right: 1px solid var(--border-subtle);
+}
+
+.jn-mobile-bar__item:last-child {
+  border-right: 0;
+}
+
+.jn-mobile-bar__item--accent {
+  background-color: #c82828;
+  color: #ffffff;
+}
+
+@media (min-width: 768px) {
+  .jn-mobile-bar {
+    display: none;
+  }
+}

@@ -1,0 +1,17 @@
+node_modules/
+dist/
+dist-ssr/
+.vercel/
+*.local
+.env
+.env.*
+!.env.example
+*.log
+coverage/
+playwright-report/
+test-results/
+.playwright-mcp/
+.DS_Store
+Thumbs.db
+NEW-GYM-PHOTOS/
+*.tsbuildinfo

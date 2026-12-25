@@ -1,0 +1,106 @@
+.jn-footer {
+  background-color: #070707;
+  border-top: 1px solid var(--border-subtle);
+  padding-top: clamp(56px, 8vw, 108px);
+  padding-bottom: 40px;
+}
+
+@media (max-width: 767px) {
+  .jn-footer {
+    padding-bottom: 108px;
+  }
+}
+
+.jn-footer__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  padding-bottom: clamp(32px, 5vw, 56px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.jn-footer__top-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  min-height: 48px;
+  border: 1px solid var(--border-subtle);
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: var(--text-primary);
+  transition:
+    border-color 0.22s ease,
+    background-color 0.22s ease;
+}
+
+.jn-footer__top-btn:hover {
+  border-color: var(--red-power);
+  background-color: rgba(217, 56, 56, 0.12);
+}
+
+.jn-footer__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 32px;
+  padding-block: clamp(32px, 5vw, 48px);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+@media (min-width: 768px) {
+  .jn-footer__grid {
+    grid-template-columns: 0.8fr 1.2fr 1fr;
+  }
+}
+
+.jn-footer__col {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.jn-footer__col-label {
+  font-family: var(--font-body);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: var(--red-power);
+}
+
+.jn-footer__links {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.jn-footer__links a {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  transition: color 0.2s ease;
+}
+
+.jn-footer__links a:hover {
+  color: var(--text-primary);
+}
+
+.jn-footer__text {
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  max-width: 40ch;
+}
+
+.jn-footer__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 24px;
+  font-size: 0.84rem;
+  color: var(--text-muted);
+}
